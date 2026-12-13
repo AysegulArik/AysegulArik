@@ -1,95 +1,148 @@
-<p align="center">
-  <img src="./assets/profile-banner.png" width="100%" alt="Ayşegül Arık - QA Automation">
-</p>
-<h1 align="center">Hi, I'm Ayşegül Arık 👋</h1>
+<div align="center">
+  <img src="assets/banner.png" alt="Ayşegül Arık - QA Automation Tester" width="100%"/>
+</div>
 
-<h3 align="center">
-### 💜   QA Automation Tester | Software Testing | ASP.NET Core MVC
-</h3>
+<br/>
 
-<p align="center">
-  Passionate about Software Quality Assurance,
-  Manual Testing and Test Automation.
-</p>
+<table>
+<tr>
+<td width="28%" valign="top" align="left">
 
----
+<p align="center"><img src="assets/avatar.png" width="190" alt="Ayşegül Arık"/></p>
 
-<h2 align="center">🛠️ Technologies & Tools</h2>
+## Ayşegül Arık
+**AysegulArik**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,selenium,cs,dotnet,visualstudio,git,github,sqlserver" />
-</p>
-
-I'm passionate about Software Quality Assurance, Manual Testing, and Test Automation.
-
-I focus on understanding software quality from both user and technical perspectives. I continuously improve my technical skills through hands-on projects and continuous learning.
+💻 **QA Automation Tester | Software Testing**
 
 ---
 
-## 👩‍💻 About Me
-
-- 🔍 Interested in Software Testing and Quality Assurance.
-- 🧪 Learning and practicing Test Automation.
-- 💻 Developing applications with ASP.NET Core MVC.
-- 📚 Continuously improving my technical skills.
-- 🎯 Focused on software quality and reliable applications.
+*Passionate about Software Quality Assurance, Manual Testing, and Test Automation.* 💜
 
 ---
 
-## 🛠️ Technologies & Tools
+🐙 GitHub: [AysegulArik](https://github.com/AysegulArik)  
+🔗 [LinkedIn](https://www.linkedin.com/in/KULLANICI-ADIN)  
+✉️ [Email](mailto:EMAIL-ADRESIN)
 
-### Testing & Automation
+---
 
+📍 Türkiye  
+🎓 ASP.NET Core MVC Bootcamp
+
+<p align="center"><em>✨ Keep learning,<br/>keep growing 💜</em></p>
+
+</td>
+<td width="72%" valign="top">
+
+### 👩‍💻 About Me
+
+I'm interested in **Software Testing, Quality Assurance, and Test Automation.**
+
+I focus on understanding software quality from both user and technical perspectives.  
+I continuously improve my skills through practical projects and hands-on learning.
+
+### 🛠️ Technologies & Tools
+
+**Testing & Automation**  
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
-### Development & Database
-
-![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+**Development & Database**  
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-### Version Control
-
+**Version Control**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
+</td>
+</tr>
+</table>
 
-## 📚 Currently Learning
+<table>
+<tr>
+<td width="28%" valign="top">
 
-- ASP.NET Core MVC
-- Entity Framework Core
-- Backend Development
-- Software Test Automation
-- Database Management
+### 📖 Currently Learning
 
----
+✅ ASP.NET Core MVC  
+✅ Backend Development  
+✅ Software Test Automation  
+✅ Database Management
 
-## 🚀 Featured Projects
+<p align="right"><em>Always<br/>learning...</em></p>
 
-### 📌 Identity Email Project
+</td>
+<td width="72%" valign="top">
 
-ASP.NET Core Identity and email functionality.
+### 🚀 Featured Projects
 
-[View Repository](https://github.com/AysegulArik/MYAkademi_IdentityEmailProject)
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### 📌 Portfolio Project
+📁 **MYAcademi Portfolio Project**  
+An ASP.NET Core MVC portfolio application with Entity Framework.
 
-An ASP.NET Core MVC portfolio application developed with Entity Framework Core and SQL Server.
+[🔗 View Repository →](https://github.com/AysegulArik/MYAcademi-Portfolio)
 
-### 📌 Test Automation Projects
+</td>
+<td width="33%" valign="top">
 
-Exploring automated testing with Selenium and Playwright.
+📁 **Identity Email Project**  
+An ASP.NET Core project focused on Identity and email functionality.
 
----
+[🔗 View Repository →](https://github.com/AysegulArik/Identity-Email-Project)
 
-## 🤝 Connect With Me
+</td>
+<td width="33%" valign="top">
 
-[![GitHub](https://img.shields.io/badge/GitHub-AysegulArik-181717?style=for-the-badge&logo=github)](https://github.com/AysegulArik)
+📁 **Playwright Automation Project**  
+End-to-end test automation with Playwright.
 
----
+[🔗 View Repository →](https://github.com/AysegulArik/Playwright-Automation-Project)
 
-⭐ Thanks for visiting my profile!
+</td>
+</tr>
+</table>
 
+<p align="right"><a href="https://github.com/AysegulArik?tab=repositories"><b>View all →</b></a></p>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="40%" valign="top">
+
+### 📊 GitHub Statistics
+
+<img src="https://github-readme-stats.vercel.app/api?username=AysegulArik&show_icons=true&hide_border=true&hide_title=true&icon_color=7c3aed&text_color=333333&bg_color=00000000&include_all_commits=true" alt="GitHub Stats" width="100%"/>
+
+<img src="https://ghchart.rshah.org/7c3aed/AysegulArik" alt="Contributions" width="100%"/>
+
+</td>
+<td width="30%" valign="top">
+
+### 🔤 Top Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AysegulArik&layout=donut&hide_border=true&hide_title=true&bg_color=00000000&text_color=333333&langs_count=4" alt="Top Languages" width="100%"/>
+
+</td>
+<td width="30%" valign="top" align="center">
+
+### 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AysegulArik)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/KULLANICI-ADIN)  
+[![Email](https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL-ADRESIN)
+
+*Let's build something great together!* 💜
+
+</td>
+</tr>
+</table>
