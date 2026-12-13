@@ -22,8 +22,8 @@
 ---
 
 🐙 GitHub: [AysegulArik](https://github.com/AysegulArik)  
-🔗 [LinkedIn](https://www.linkedin.com/in/KULLANICI-ADIN)  
-✉️ [Email](mailto:EMAIL-ADRESIN)
+🔗 [LinkedIn](https://www.linkedin.com/in/aysegularik/)  
+✉️ [Email](mailto:aysegularik.qa@gmail.com)
 
 ---
 
@@ -87,7 +87,7 @@ I continuously improve my skills through practical projects and hands-on learnin
 📁 **MYAcademi Portfolio Project**  
 An ASP.NET Core MVC portfolio application with Entity Framework.
 
-[🔗 View Repository →](https://github.com/AysegulArik/MYAcademi-Portfolio)
+[🔗 View Repository →](https://github.com/AysegulArik/MYAcademi_PortfolioProject)
 
 </td>
 <td width="33%" valign="top">
@@ -95,7 +95,7 @@ An ASP.NET Core MVC portfolio application with Entity Framework.
 📁 **Identity Email Project**  
 An ASP.NET Core project focused on Identity and email functionality.
 
-[🔗 View Repository →](https://github.com/AysegulArik/Identity-Email-Project)
+[🔗 View Repository →](https://github.com/AysegulArik/MYAkademi_IdentityEmailProject)
 
 </td>
 <td width="33%" valign="top">
@@ -138,8 +138,8 @@ End-to-end test automation with Playwright.
 ### 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AysegulArik)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/KULLANICI-ADIN)  
-[![Email](https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL-ADRESIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aysegularik/)  
+[![Email](https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aysegularik.qa@gmail.com)
 
 *Let's build something great together!* 💜
 
