@@ -8,16 +8,16 @@
 <tr>
 <td width="28%" valign="top" align="left">
 
-
+//<p align="center"><img src="assets/avatar.png" width="190" alt="Ayşegül Arık"/></p>
 
 ## Ayşegül Arık
 **AysegulArik**
 
-💻 **QA Automation Tester | Software Testing**
+💻 **QA Automation Tester | Software Developer**
 
 ---
 
-*Passionate about Software Quality Assurance, Manual Testing, and Test Automation.* 💜
+*Passionate about Software Quality Assurance, Manual Testing,Test Automation and Software Developer.* 💜
 
 ---
 
@@ -37,7 +37,7 @@
 
 ### 👩‍💻 About Me
 
-I'm interested in **Software Testing, Quality Assurance, and Test Automation.**
+I'm interested in **Software Testing, Quality Assurance, Test Automation and Software Developer.**
 
 I focus on understanding software quality from both user and technical perspectives.  
 I continuously improve my skills through practical projects and hands-on learning.
@@ -53,6 +53,7 @@ I continuously improve my skills through practical projects and hands-on learnin
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **Version Control**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
