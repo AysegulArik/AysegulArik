@@ -65,7 +65,7 @@ I continuously improve my skills through practical projects and hands-on learnin
 
 <table>
 <tr>
-<td width="28%" valign="top">
+<td width="35%" valign="top">
 
 ### 📖 Currently Learning
 
@@ -77,7 +77,7 @@ I continuously improve my skills through practical projects and hands-on learnin
 <p align="right"><em>Always<br/>learning...</em></p>
 
 </td>
-<td width="72%" valign="top">
+<td width="65%" valign="top">
 
 ### 🚀 Featured Projects
 
