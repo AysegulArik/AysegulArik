@@ -5,8 +5,12 @@
 <br/>
 
 <table width="100%">
+<colgroup>
+<col width="28%">
+<col width="72%">
+</colgroup>
 <tr>
-<td width="28%" valign="top" align="left">
+<td valign="top" align="left">
 
 <!--
 <p align="center">
@@ -68,8 +72,12 @@ I continuously improve my skills through practical projects and hands-on learnin
 </table>
 
 <table width="100%">
+<colgroup>
+<col width="28%">
+<col width="72%">
+</colgroup>
 <tr>
-<td width="28%" valign="top" align="left">
+<td valign="top" align="left">
 
 ### 📖 Currently Learning
 
