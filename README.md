@@ -8,7 +8,11 @@
 <tr>
 <td width="28%" valign="top" align="left">
 
-//<p align="center"><img src="assets/avatar.png" width="190" alt="Ayşegül Arık"/></p>
+<!--
+<p align="center">
+<img src="assets/avatar.png" width="190" alt="Ayşegül Arık"/>
+</p>
+-->
 
 ## Ayşegül Arık
 **AysegulArik**
