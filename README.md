@@ -4,7 +4,7 @@
 
 <br/>
 
-<table>
+<table width="100%">
 <tr>
 <td width="28%" valign="top" align="left">
 
@@ -63,7 +63,7 @@ I continuously improve my skills through practical projects and hands-on learnin
 </tr>
 </table>
 
-<table>
+<table width="100%">
 <tr>
 <td width="28%" valign="top" align="left">
 
