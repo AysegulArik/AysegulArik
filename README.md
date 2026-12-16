@@ -1,15 +1,9 @@
-&#x20;\<div align="center">
-&#x20; \<img src="assets/banner.png" alt="Ayşegül Arık - QA Automation Tester" width="100%"/>
-\</div>
-
-\<br/>
-
-\<table width="100%">
+&#x20;\<table width="100%">
 \<tr>
-\<td width="20%" rowspan="3" valign="top">
+\<td width="22%" rowspan="4" valign="top">
 
 \<div align="center">
-&#x20; \<img src="assets/avatar.png" width="190" alt="Ayşegül Arık"/>
+\<img src="assets/avatar.png" width="190" alt="Ayşegül Arık"/>
 \</div>
 
 \<h2>Ayşegül Arık\</h2>
@@ -36,7 +30,7 @@
 
 🎓 ASP.NET Core MVC Bootcamp
 
-\<br/>
+\<hr/>
 
 \<div align="center">
 
@@ -45,10 +39,21 @@
 \</div>
 
 \</td>
+\<td width="78%" valign="top">
 
-\<td width="80%" valign="top">
+\<div align="center">
+\<img src="assets/banner.png" alt="Ayşegül Arık - QA Automation Tester" width="100%"/>
+\</div>
 
-\<table width="100%"> \<tr> \<td width="50%" valign="top">
+\</td>
+\</tr>
+
+\<tr>
+\<td width="78%" valign="top">
+
+\<table width="100%">
+\<tr>
+\<td width="50%" valign="top">
 
 \<h3>👩‍💻 About Me\</h3>
 
@@ -65,22 +70,26 @@ I continuously improve my skills through practical projects and hands-on learnin
 
 **Testing & Automation**
 
-\
+
+
 
 
 
 
 **Development & Database**
 
-\
 
 
-\
+
+
+
+
 
 
 **Version Control**
 
-\
+
+
 
 
 \</td>
@@ -91,7 +100,7 @@ I continuously improve my skills through practical projects and hands-on learnin
 \</tr>
 
 \<tr>
-\<td width="80%" valign="top">
+\<td width="78%" valign="top">
 
 \<table width="100%">
 \<tr>
@@ -115,8 +124,7 @@ I continuously improve my skills through practical projects and hands-on learnin
 
 \</div>
 
-\</td>
-\<td width="70%" valign="top">
+\</td> \<td width="70%" valign="top">
 
 \<h3>🚀 Featured Projects\</h3>
 
@@ -130,8 +138,7 @@ An ASP.NET Core MVC portfolio application with Entity Framework.
 
 [🔗 View Repository →](https://github.com/AysegulArik/MYAcademi_PortfolioProject)
 
-\</td>
-\<td width="33%" valign="top">
+\</td> \<td width="33%" valign="top">
 
 📁 **Identity Email Project**
 
@@ -139,8 +146,7 @@ An ASP.NET Core project focused on Identity and email functionality.
 
 [🔗 View Repository →](https://github.com/AysegulArik/MYAkademi_IdentityEmailProject)
 
-\</td>
-\<td width="33%" valign="top">
+\</td> \<td width="33%" valign="top">
 
 📁 **Playwright Automation Project**
 
@@ -165,9 +171,12 @@ End-to-end test automation with Playwright.
 \</td>
 \</tr>
 
-\<tr> \<td width="20%">\</td> \<td width="80%" valign="top">
+\<tr>
+\<td width="78%" valign="top">
 
-\<table width="100%"> \<tr> \<td width="50%" valign="top">
+\<table width="100%">
+\<tr>
+\<td width="50%" valign="top">
 
 \<h3>📊 GitHub Statistics\</h3>
 
@@ -175,8 +184,7 @@ End-to-end test automation with Playwright.
 
 \<img src="[https://ghchart.rshah.org/7c3aed/AysegulArik](https://ghchart.rshah.org/7c3aed/AysegulArik)" width="100%" alt="GitHub Contributions"/>
 
-\</td>
-\<td width="25%" valign="top">
+\</td> \<td width="25%" valign="top">
 
 \<h3>🔤 Top Languages\</h3>
 
@@ -202,4 +210,3 @@ End-to-end test automation with Playwright.
 \</td>
 \</tr>
 \</table>
-
