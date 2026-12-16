@@ -1,212 +1,161 @@
-&#x20;\<table width="100%">
-\<tr>
-\<td width="22%" rowspan="4" valign="top">
+<div align="center">
+  <img src="assets/banner.png" alt="Ayşegül Arık - QA Automation Tester" width="100%"/>
+</div>
 
-\<div align="center">
-\<img src="assets/avatar.png" width="190" alt="Ayşegül Arık"/>
-\</div>
+<br/>
 
-\<h2>Ayşegül Arık\</h2>
+<table width="100%">
+<colgroup>
+<col width="28%">
+<col width="72%">
+</colgroup>
+<tr>
+<td valign="top" align="left">
 
+<!--
+<p align="center">
+<img src="assets/avatar.png" width="190" alt="Ayşegül Arık"/>
+</p>
+-->
+
+## Ayşegül Arık
 **AysegulArik**
 
-💻 **QA Automation Tester | Software Developer**
+💻 **QA Automation Tester |   Software Developer**
 
-\<hr/>
+---
 
-*Passionate about Software Quality Assurance, Manual Testing, Test Automation and Software Development.* 💜
+*Passionate about Software Quality Assurance, Manual Testing,Test Automation and Software Developer.* 💜
 
-\<hr/>
+---
 
-🐙 GitHub: [AysegulArik](https://github.com/AysegulArik)
+🐙 GitHub: [AysegulArik](https://github.com/AysegulArik)  
+🔗 Linkedin:[LinkedIn](https://www.linkedin.com/in/aysegularik/)  
+✉️ Email: [Email](mailto:aysegularik.qa@gmail.com)
 
-🔗 [LinkedIn](https://www.linkedin.com/in/aysegularik/)
+---
 
-✉️ [Email](mailto\:aysegularik.qa@gmail.com)
-
-\<hr/>
-
-📍 Türkiye
-
+📍 Türkiye  
 🎓 ASP.NET Core MVC Bootcamp
 
-\<hr/>
+<p align="center"><em>✨ Keep learning,<br/>keep growing 💜</em></p>
 
-\<div align="center">
+</td>
+<td width="72%" valign="top">
 
-*✨ Keep learning, keep growing 💜*
+### 👩‍💻 About Me
 
-\</div>
+I'm interested in **Software Testing, Quality Assurance, Test Automation and Software Developer.**
 
-\</td>
-\<td width="78%" valign="top">
-
-\<div align="center">
-\<img src="assets/banner.png" alt="Ayşegül Arık - QA Automation Tester" width="100%"/>
-\</div>
-
-\</td>
-\</tr>
-
-\<tr>
-\<td width="78%" valign="top">
-
-\<table width="100%">
-\<tr>
-\<td width="50%" valign="top">
-
-\<h3>👩‍💻 About Me\</h3>
-
-I'm interested in **Software Testing, Quality Assurance, Test Automation and Software Development.**
-
-I focus on understanding software quality from both user and technical perspectives.
-
+I focus on understanding software quality from both user and technical perspectives.  
 I continuously improve my skills through practical projects and hands-on learning.
 
-\</td>
-\<td width="50%" valign="top">
+### 🛠️ Technologies & Tools
 
-\<h3>🛠️ Technologies & Tools\</h3>
+**Testing & Automation**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
-**Testing & Automation**
+**Development & Database**  
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
+**Version Control**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+</td>
+</tr>
+</table>
 
+<table width="100%">
+<colgroup>
+<col width="28%">
+<col width="72%">
+</colgroup>
+<tr>
+<td valign="top" align="left">
 
+### 📖 Currently Learning
 
-
-
-**Development & Database**
-
-
-
-
-
-
-
-
-
-**Version Control**
-
-
-
-
-
-\</td>
-\</tr>
-\</table>
-
-\</td>
-\</tr>
-
-\<tr>
-\<td width="78%" valign="top">
-
-\<table width="100%">
-\<tr>
-\<td width="30%" valign="top">
-
-\<h3>📖 Currently Learning\</h3>
-
-✅ ASP.NET Core MVC
-
-✅ Backend Development
-
-✅ Software Test Automation
-
+✅ ASP.NET Core MVC  
+✅ Backend Development  
+✅ Software Test Automation  
 ✅ Database Management
 
-\<br/>
+<p align="right"><em>Always<br/>learning...</em></p>
 
-\<div align="center">
+</td>
+<td width="72%" valign="top">
 
-*Always learning...*
+### 🚀 Featured Projects
 
-\</div>
+<table>
+<tr>
+<td width="33%" valign="top">
 
-\</td> \<td width="70%" valign="top">
-
-\<h3>🚀 Featured Projects\</h3>
-
-\<table width="100%">
-\<tr>
-\<td width="33%" valign="top">
-
-📁 **MYAcademi Portfolio Project**
-
+📁 **MYAcademi Portfolio Project**  
 An ASP.NET Core MVC portfolio application with Entity Framework.
 
 [🔗 View Repository →](https://github.com/AysegulArik/MYAcademi_PortfolioProject)
 
-\</td> \<td width="33%" valign="top">
+</td>
+<td width="33%" valign="top">
 
-📁 **Identity Email Project**
-
+📁 **Identity Email Project**  
 An ASP.NET Core project focused on Identity and email functionality.
 
 [🔗 View Repository →](https://github.com/AysegulArik/MYAkademi_IdentityEmailProject)
 
-\</td> \<td width="33%" valign="top">
+</td>
+<td width="33%" valign="top">
 
-📁 **Playwright Automation Project**
-
+📁 **Playwright Automation Project**  
 End-to-end test automation with Playwright.
 
 [🔗 View Repository →](https://github.com/AysegulArik/Playwright-Automation-Project)
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
-\<div align="right">
+<p align="right"><a href="https://github.com/AysegulArik?tab=repositories"><b>View all →</b></a></p>
 
-[**View all repositories →**](https://github.com/AysegulArik?tab=repositories)
+</td>
+</tr>
+</table>
 
-\</div>
+<table>
+<tr>
+<td width="40%" valign="top">
 
-\</td>
-\</tr>
-\</table>
+### 📊 GitHub Statistics
 
-\</td>
-\</tr>
+<img src="https://github-readme-stats.vercel.app/api?username=AysegulArik&show_icons=true&hide_border=true&hide_title=true&icon_color=7c3aed&text_color=333333&bg_color=00000000&include_all_commits=true" alt="GitHub Stats" width="100%"/>
 
-\<tr>
-\<td width="78%" valign="top">
+<img src="https://ghchart.rshah.org/7c3aed/AysegulArik" alt="Contributions" width="100%"/>
 
-\<table width="100%">
-\<tr>
-\<td width="50%" valign="top">
+</td>
+<td width="30%" valign="top">
 
-\<h3>📊 GitHub Statistics\</h3>
+### 🔤 Top Languages
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=AysegulArik&show_icons=true&hide_border=true&hide_title=true&icon_color=7c3aed&text_color=333333&bg_color=00000000&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=AysegulArik\&show_icons=true\&hide_border=true\&hide_title=true\&icon_color=7c3aed\&text_color=333333\&bg_color=00000000\&include_all_commits=true)" width="100%" alt="GitHub Statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AysegulArik&layout=donut&hide_border=true&hide_title=true&bg_color=00000000&text_color=333333&langs_count=4" alt="Top Languages" width="100%"/>
 
-\<img src="[https://ghchart.rshah.org/7c3aed/AysegulArik](https://ghchart.rshah.org/7c3aed/AysegulArik)" width="100%" alt="GitHub Contributions"/>
+</td>
+<td width="30%" valign="top" align="center">
 
-\</td> \<td width="25%" valign="top">
+### 🤝 Connect With Me
 
-\<h3>🔤 Top Languages\</h3>
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AysegulArik&layout=donut&hide_border=true&hide_title=true&bg_color=00000000&text_color=333333&langs_count=4](https://github-readme-stats.vercel.app/api/top-langs/?username=AysegulArik\&layout=donut\&hide_border=true\&hide_title=true\&bg_color=00000000\&text_color=333333\&langs_count=4)" width="100%" alt="Top Languages"/>
-
-\</td>
-\<td width="25%" valign="top" align="center">
-
-\<h3>🤝 Connect With Me\</h3>
-
-
-
-
-
-
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AysegulArik)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aysegularik/)  
+[![Email](https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aysegularik.qa@gmail.com)
 
 *Let's build something great together!* 💜
 
-\</td>
-\</tr>
-\</table>
-
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
