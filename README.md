@@ -13,7 +13,7 @@
 ## Ayşegül Arık
 **AysegulArik**
 
-💻 **QA Automation Tester | Software Developer**
+💻 **QA Automation Tester |   Software Developer**
 
 ---
 
@@ -22,8 +22,8 @@
 ---
 
 🐙 GitHub: [AysegulArik](https://github.com/AysegulArik)  
-🔗 [LinkedIn](https://www.linkedin.com/in/aysegularik/)  
-✉️ [Email](mailto:aysegularik.qa@gmail.com)
+🔗 Linkedin:[LinkedIn](https://www.linkedin.com/in/aysegularik/)  
+✉️ Email: [Email](mailto:aysegularik.qa@gmail.com)
 
 ---
 
